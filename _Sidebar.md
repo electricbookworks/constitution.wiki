@@ -1,4 +1,4 @@
-[Structure and numbering](https://github.com/electricbookworks/constitution/wiki/Structure-and-numbering)
+**[Structure and numbering](https://github.com/electricbookworks/constitution/wiki/Structure-and-numbering)**
 
 * [Empty list items](https://github.com/electricbookworks/constitution/wiki/Empty-list-items)
 * [Quoting list items](https://github.com/electricbookworks/constitution/wiki/Quoting-list-items)
