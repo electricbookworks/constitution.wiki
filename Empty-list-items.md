@@ -1,7 +1,3 @@
-Sometimes, to create a particular effect in HTML, we have to know some uncommon markdown tricks.
-
-## Empty list items
-
 In this list from Schedule 6, one of the parent list items contains no text:
 
 ~~~
