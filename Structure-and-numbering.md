@@ -21,13 +21,14 @@ If structured correctly in markdown, our CSS styling numbers the clauses and sub
   * lower-alpha (a, b, c)
     * lower-roman (i, ii, iii)
 
-In markdown (and specifically in kramdown, the flavour of markdown we're using), an ordered list is created when a line (following an empty line) starts with a number, a full stop and a space or a tab: 
+In markdown (and specifically in kramdown, the flavour of markdown we're using), an ordered list is created when a line (following an empty line) starts with a number, a full stop and a tab: 
 
 ~~~
 1. A list item.
 ~~~
 
-Each new list item must also start number–full-stop–space:
+(You can also use a space instead of a tab in markdown, but [we prefer a tab](http://electricbookworks.github.io/electric-book-workflow/guide/60-troubleshooting.html#markdown).)
+Each new list item must also start number–full-stop–tab:
 
 ~~~
 1. A list item.
