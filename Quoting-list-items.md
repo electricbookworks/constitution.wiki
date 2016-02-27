@@ -52,7 +52,9 @@ When the quoted passage starts with a second- or third-level list number (e.g. `
 	> (b) An amended quota of votes per seat shall be determined by dividing the total number of votes cast nationally, minus the number of votes cast nationally in favour of the party referred to in paragraph (a), by the number of seats in the Assembly, plus one, minus the number of seats finally allocated to the said party in terms of paragraph (a).
 ~~~
 
-When the quote includes a heading with a number, do not mark the heading as a heading (it should not appear in the table of contents generated from headings), and escape the autonumbering with a slash before the period in the number. For example, see Annexure A section 9:
+Annexure D also contains several similar issues.
+
+When the quote includes a section heading (which we number), do not mark the heading as a heading (it should not appear in the table of contents generated from headings), and escape the autonumbering with a slash before the period in the number. For example, see Annexure A section 9:
 
 ~~~
 9.	The replacement of item 16 with the following item:
