@@ -1,3 +1,1 @@
-# Guide for contributors
-
-[Useful regex](https://github.com/electricbookworks/constitution/wiki/Useful-regex)
+This wiki contains useful info for contributors, such as tips on recreating the Constitution in markdown.
