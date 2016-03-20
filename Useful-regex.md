@@ -6,7 +6,7 @@ Once we had cropped the original PDFs, saved as .docx and converted to markdown 
 
 Naturally the regex couldn't fix everything and there was still a lot of human clean-up to do (e.g. numbering headings, correcting list-item structure, fixing incorrect cases, etc.).
 
-### Our batch regex
+## Our batch regex
 
 To create and run our batch sequence, we used Sublime Text 3 with the RegReplace plugin. 
 
@@ -209,7 +209,7 @@ While we were fixing bugs in the regex, we included this in `Default.sublime-com
 
 By changing which argument we were using, and setting it to `find-only`, we could try out one regex at a time (command palette > 'Constitution: debug regex') and see what it found, or whether it threw an error.
 
-### Useful tips
+## Useful tips
 
 Since we were learning while doing, we learned some things you also may not have known:
 
