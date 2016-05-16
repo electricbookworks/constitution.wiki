@@ -4,6 +4,8 @@ So far, the raw files from the CSIR are large `.wav` files. So we first batch-co
 
 I've found it easiest to use Adobe Media Encoder. If you don't have access to that, it's possible though more complicated to use FFMPEG or Audacity.
 
+Save the files in the given language's `audio` folder. E.g. `constitution/en/audio`.
+
 To place an audio file in markdown, simply use this tag:
 
 ~~~
